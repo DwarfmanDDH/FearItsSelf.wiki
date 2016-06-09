@@ -1,5 +1,5 @@
-The Serpent
+[The Serpent](https://github.com/DwarfmanDDH/FearItsSelf/wiki/)
 
-Thor
+[Thor](https://github.com/DwarfmanDDH/FearItsSelf/wiki/)
 
-Captian America
+[Captian America](https://github.com/DwarfmanDDH/FearItsSelf/wiki/)

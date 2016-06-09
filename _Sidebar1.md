@@ -1,5 +1,5 @@
 
-1. ###[Home](https://github.com/DwarfmanDDH/FearItsSelf/wiki/Home)
+* ###[Home](https://github.com/DwarfmanDDH/FearItsSelf/wiki/Home)
 
 * ###[Characters](https://github.com/DwarfmanDDH/FearItsSelf/wiki/Characters)
 

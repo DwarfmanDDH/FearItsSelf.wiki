@@ -1,9 +1,9 @@
 #Teams
 ##Worthy
-team = false
+`bool team = false`
 
 ##Mighty
-team = true
+`bool team = true`
 
 ##Asgardians
 `int team = 2`

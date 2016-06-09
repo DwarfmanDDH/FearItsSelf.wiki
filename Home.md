@@ -3,7 +3,7 @@ Welcome to the FearItsSelf wiki!
 Fear Its Self is a story line in marvel comics.
 ##Pages
 
-1. ###[Home](https://github.com/DwarfmanDDH/FearItsSelf/wiki/Home)
+* ###[Home](https://github.com/DwarfmanDDH/FearItsSelf/wiki/Home)
 
 * ###[Characters](https://github.com/DwarfmanDDH/FearItsSelf/wiki/Characters)
 

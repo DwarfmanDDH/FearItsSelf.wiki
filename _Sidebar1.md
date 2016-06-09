@@ -5,7 +5,7 @@
 
 * [Thor](https://github.com/DwarfmanDDH/FearItsSelf/wiki/Thor/)
 
-1. ###[Teams](https://github.com/DwarfmanDDH/FearItsSelf/wiki/Team/)
+1. ###[Teams](https://github.com/DwarfmanDDH/FearItsSelf/wiki/Teams/)
 
 * [Worthy](https://github.com/DwarfmanDDH/FearItsSelf/wiki/)
 

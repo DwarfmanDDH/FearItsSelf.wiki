@@ -7,8 +7,8 @@
 
 1. ###[Teams](https://github.com/DwarfmanDDH/FearItsSelf/wiki/Teams/)
 
-* [Worthy](https://github.com/DwarfmanDDH/FearItsSelf/wiki/)
+* [Worthy](https://github.com/DwarfmanDDH/FearItsSelf/wiki/Worthy)
 
-* [Mighty](https://github.com/DwarfmanDDH/FearItsSelf/wiki/)
+* [Mighty](https://github.com/DwarfmanDDH/FearItsSelf/wiki/Mighty)
 
-* [Asgardians](https://github.com/DwarfmanDDH/FearItsSelf/wiki/)
+* [Asgardians](https://github.com/DwarfmanDDH/FearItsSelf/wiki/Asgardians)

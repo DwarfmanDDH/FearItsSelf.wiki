@@ -1,2 +1,1 @@
-###Teams
-###Characters
+###Teams          ###Characters

@@ -15,4 +15,4 @@ Fear Its Self is a story line in marvel comics.
 
  * [Mighty](https://github.com/DwarfmanDDH/FearItsSelf/wiki/)
 
-* [Asgardians](https://github.com/DwarfmanDDH/FearItsSelf/wiki/)
+ * [Asgardians](https://github.com/DwarfmanDDH/FearItsSelf/wiki/)

@@ -9,7 +9,7 @@ Fear Its Self is a story line in marvel comics.
 
 * [Thor](https://github.com/DwarfmanDDH/FearItsSelf/wiki/Thor/)
 
-1. ###[Teams](https://github.com/DwarfmanDDH/FearItsSelf/wiki/Team/)
+3. ###[Teams](https://github.com/DwarfmanDDH/FearItsSelf/wiki/Team/)
 
 * [Worthy](https://github.com/DwarfmanDDH/FearItsSelf/wiki/)
 

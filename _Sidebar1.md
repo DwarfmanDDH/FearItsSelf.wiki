@@ -1,2 +1,12 @@
-#Teams
-#Characters
+
+1. ###[Home](https://github.com/DwarfmanDDH/FearItsSelf/wiki/Home)
+
+1. ###[Characters](https://github.com/DwarfmanDDH/FearItsSelf/wiki/Characters)
+
+1. ###[Teams](https://github.com/DwarfmanDDH/FearItsSelf/wiki/Team/)
+
+* [Worthy](https://github.com/DwarfmanDDH/FearItsSelf/wiki/)
+
+* [Mighty](https://github.com/DwarfmanDDH/FearItsSelf/wiki/)
+
+* [Asgardians](https://github.com/DwarfmanDDH/FearItsSelf/wiki/)
